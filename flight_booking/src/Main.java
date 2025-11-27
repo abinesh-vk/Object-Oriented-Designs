@@ -1,6 +1,6 @@
 import java.util.*;
 import java.util.HashMap;
-class Flight{
+class Flight {
     String flight_id;
     int available_seats=50;
     int ticket_price=5000;
@@ -9,6 +9,7 @@ class Flight{
     Flight(String flight_id){
         this.flight_id=flight_id;
     }
+
     void addBookings(String b_id,Booking b){
         this.Booking_List.put(b_id,b);
         this.available_seats-=b.no_of_seats;
