@@ -8,6 +8,7 @@ public class Main {
         }
         Booking_function(Taxi_list);
     }
+
     static void Booking_function(HashMap<String,Taxi>Taxi_list){
         Scanner sc=new Scanner(System.in);
         while(true){

@@ -10,6 +10,7 @@ public class Bookings {
         this.BookingID=BookingID;
         this.CustomerID=CustomerID;
     }
+
     public void set_booking_details(char From,char To,int pickUpTime){
         this.From=From;
         this.To=To;
